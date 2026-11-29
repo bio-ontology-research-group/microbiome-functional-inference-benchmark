@@ -8,7 +8,7 @@
     "Tax4Fun2"
   ],
   "training_performed": false,
-  "source_root": "/home/hernan_melmoth/Documents/phd_work/functions_inference_benchmark_EQ",
+  "source_root": "external_source_not_distributed",
   "all_screen_replays_pass": true,
   "generated_files": 36
 }

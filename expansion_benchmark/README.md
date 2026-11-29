@@ -1,10 +1,8 @@
 # Completed Table 2.2 expansion benchmark
 
-This directory is an additive extension of the repository's frozen starting
-point. Nothing outside `expansion_benchmark/` is required to change when this
-analysis is rebuilt. The runner reads completed processed matrices from the
-research workspace, never writes to that workspace, and writes every generated
-artifact here.
+This directory preserves a historical expansion analysis. It is not the public
+entry point for the current manuscript; use `notebooks/03_manuscript_reproduction.ipynb`
+or `scripts/run_manuscript_analysis.py` for that workflow.
 
 The analysis asks how two already-computed amplicon functional-inference
 methods—PICRUSt2 and Tax4Fun2—behave across every completed, ready-to-use study
@@ -95,10 +93,9 @@ jupyter nbconvert --to notebook --execute --inplace \
   expansion_benchmark/notebooks/01_completed_table_2_2_expansion_benchmark.ipynb
 ```
 
-The source root defaults to
-`/home/hernan_melmoth/Documents/phd_work/functions_inference_benchmark_EQ` and
-can be overridden with `PICRUST_BENCHMARK_SOURCE_ROOT`. It is treated as
-read-only. `--overwrite` removes and recreates only the generated
+The historical source root must be supplied with
+`PICRUST_BENCHMARK_SOURCE_ROOT` and is treated as read-only. `--overwrite`
+removes and recreates only the generated
 `expansion_benchmark/results/` and `expansion_benchmark/figures/` directories.
 
 `run_expansion_benchmark.py` records source paths, byte sizes, and SHA-256

@@ -1,13 +1,14 @@
 # Scripts
 
-- `replay_bundled_group_metrics.py` reruns the profile, Matchado et al.-derived,
-  and Sun et al.-derived calculations from the processed files committed under
-  `data/studies/`. This is the script used by Notebook 1.
-- `build_benchmark_notebooks.py` generates the two notebooks from their
-  version-controlled source cells.
-- `build_public_data_bundle.py` and `replay_published_group_metrics.py` are
-  maintainer scripts for rebuilding the distributed data from the separate
-  frozen evidence workspace. They are not required to run the published
-  notebooks.
+Reader-facing manuscript workflow:
 
-Repository users need only install the package and execute the notebooks.
+- `run_manuscript_analysis.py` calculates every canonical numerical table from
+  the released processed matrices and versioned manuscript manifests.
+- `render_manuscript_figures.py` renders figures and LaTeX tables from those
+  numerical tables. It does not recalculate metrics.
+- `validate_manuscript_outputs.py` checks scientific and file-level invariants.
+- `build_manuscript_notebook.py` regenerates the public notebook source.
+
+Historical helper scripts used by the two compact reference notebooks are
+retained for those notebooks only. They are not required for the current
+manuscript reproduction workflow.

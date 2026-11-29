@@ -29,12 +29,13 @@ EXPANSION = REPO / "expansion_benchmark"
 INPUTS = HERE / "inputs"
 RESULTS = HERE / "results"
 FIGURES = HERE / "figures"
-SOURCE_ROOT = Path(
-    os.environ.get(
-        "PICRUST_BENCHMARK_SOURCE_ROOT",
-        "/home/hernan_melmoth/Documents/phd_work/functions_inference_benchmark_EQ",
+SOURCE_ENV = os.environ.get("PICRUST_BENCHMARK_SOURCE_ROOT")
+SOURCE_ROOT = Path(SOURCE_ENV).resolve() if SOURCE_ENV else None
+if SOURCE_ROOT is None:
+    raise RuntimeError(
+        "The historical combined workflow requires PICRUST_BENCHMARK_SOURCE_ROOT. "
+        "For manuscript reproduction, use scripts/run_manuscript_analysis.py instead."
     )
-)
 SOURCE_ENVIRONMENT = SOURCE_ROOT / (
     "functional_inference_generalization/results/"
     "otu_taxa_independent_empo_token_strict_grouped_loso_r1/preflight/"

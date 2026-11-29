@@ -1,0 +1,15 @@
+reporting_order	contrast_id	dataset	technical_stratum_id	design	group_a	group_b	publication_reporting_group	group_a_units	group_b_units	pairs	selected_samples
+1	benchmark_blueberry	blueberry	blueberry	unpaired	Bulk	Rhizosphere	historical_benchmark	8	7		15
+2	benchmark_cameroon	cameroon	cameroon	unpaired	Entamoeba positive	Entamoeba negative	historical_benchmark	19	36		55
+3	benchmark_hmp	hmp	hmp	unpaired	Gastrointestinal_tract	Oral	historical_benchmark	66	63		129
+4	benchmark_indian	indian	indian	unpaired	Location 1	Location 2	historical_benchmark	51	55		106
+5	benchmark_primate	primate	primate	unpaired	New World	Old World	historical_benchmark	29	29		58
+6	benchmark_matchado	matchado	matchado	unpaired	CRC	CTR	historical_benchmark	41	50		91
+7	benchmark_brooks_forward	brooks_forward	brooks_forward	unpaired	BV	nonBV	historical_benchmark	4	26		30
+8	benchmark_sun_human_kw	sun_human_kw	sun_human_kw	unpaired	rural	urban	historical_benchmark	20	20		40
+9	benchmark_activated_sludge	activated_sludge	activated_sludge	unpaired	disturbed	stable	expanded_benchmark	16	17		33
+10	benchmark_han_river	han_river	han_river	unpaired	upstream	downstream	expanded_benchmark	30	15		45
+11	sun_soil_lwm_agricultural_vs_amazon_dark_earth	sun_soil_lwm	sun_soil_lwm_exact27	unpaired	agricultural soil	Amazon dark earth	expanded_benchmark	13	14		27
+12	sun_human_ty_non_us_vs_us	sun_human_ty	sun_human_ty_exact84	unpaired	non-US	US	expanded_benchmark	32	52		84
+13	han_river_summer_vs_winter_site_paired	han_river	han_river	paired	summer_Aug2016	winter_Feb2017	expanded_benchmark	15	15	15.0	30
+14	empty_quarter_surface_vs_deep_site_paired	empty_quarter	empty_quarter_341	paired	surface_soil	deep_soil	expanded_benchmark	45	45	45.0	118

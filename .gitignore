@@ -14,3 +14,11 @@ dist/
 data/raw/
 data/private/
 figures/
+
+# Manuscript artifacts are regenerated from the released processed dataset.
+manuscript/results/*
+!manuscript/results/README.md
+manuscript/tables/*
+!manuscript/tables/README.md
+manuscript/figures/*
+!manuscript/figures/README.md

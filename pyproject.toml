@@ -8,11 +8,20 @@ version = "0.1.0"
 description = "Reusable metrics and plots for paired functional-inference benchmarks."
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib", "seaborn"]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+  "statsmodels",
+]
 
 [project.optional-dependencies]
 notebooks = ["jupyter", "nbconvert", "nbformat"]
-dev = ["pytest", "jupyter", "nbconvert", "nbformat"]
+manuscript = ["huggingface_hub", "pyarrow", "jupyter", "nbconvert", "nbformat"]
+dev = ["pytest", "huggingface_hub", "pyarrow", "jupyter", "nbconvert", "nbformat"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

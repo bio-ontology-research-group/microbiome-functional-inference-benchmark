@@ -30,12 +30,8 @@ from scipy.stats import pearsonr, rankdata, spearmanr, wilcoxon
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
-SOURCE = Path(
-    os.environ.get(
-        "PICRUST_BENCHMARK_SOURCE_ROOT",
-        "/home/hernan_melmoth/Documents/phd_work/functions_inference_benchmark_EQ",
-    )
-).resolve()
+SOURCE_ENV = os.environ.get("PICRUST_BENCHMARK_SOURCE_ROOT")
+SOURCE = Path(SOURCE_ENV).resolve() if SOURCE_ENV else None
 sys.path.insert(0, str(REPO / "src"))
 
 from picrust_benchmark_metrics import (  # noqa: E402
@@ -68,6 +64,12 @@ from picrust_benchmark_metrics import (  # noqa: E402
 METHODS = ("PICRUSt2", "Tax4Fun2")
 KO_RE = re.compile(r"(?:ko:)?(K\d{5})$")
 RT = {"sep": "\t", "index": False, "float_format": "%.17g"}
+
+if SOURCE is None:
+    raise RuntimeError(
+        "The historical expansion workflow requires PICRUST_BENCHMARK_SOURCE_ROOT. "
+        "For manuscript reproduction, use scripts/run_manuscript_analysis.py instead."
+    )
 
 
 @dataclass(frozen=True)

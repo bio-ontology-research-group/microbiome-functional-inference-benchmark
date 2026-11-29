@@ -38,6 +38,21 @@ from .ranking import (
     plot_decile_outcome_composition,
 )
 from .datasets import load_processed_studies, load_processed_study
+from .publication_data import (
+    DATASET_ID,
+    load_publication_population,
+    load_study_matrices,
+    resolve_dataset_root,
+    validate_dataset_root,
+    validate_manuscript_contrast_version,
+)
+from .effect_extensions import (
+    ko_level_error,
+    paired_permutation_effects,
+    permutation_metric_row,
+    unpaired_permutation_effects,
+    weighted_calibration_components,
+)
 from .plotting import (
     plot_directional_metric_summary,
     plot_directional_roc_grid,
@@ -79,6 +94,17 @@ __all__ = [
     "plot_decile_outcome_composition",
     "load_processed_study",
     "load_processed_studies",
+    "DATASET_ID",
+    "resolve_dataset_root",
+    "validate_dataset_root",
+    "validate_manuscript_contrast_version",
+    "load_study_matrices",
+    "load_publication_population",
+    "weighted_calibration_components",
+    "ko_level_error",
+    "unpaired_permutation_effects",
+    "paired_permutation_effects",
+    "permutation_metric_row",
     "plot_profile_study_panels",
     "plot_stratum_mean_ranges",
     "plot_method_differences",
