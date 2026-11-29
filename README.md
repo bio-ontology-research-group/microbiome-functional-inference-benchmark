@@ -30,12 +30,11 @@ The release contains 64 study scopes, 2,288 paired samples, and matrices for
 WGS, PICRUSt2, Tax4Fun2, PanFP, and MetGEMs. It does not contain raw reads,
 assemblies, or model-training data.
 
-The current manuscript uses 14 biological contrasts. Dataset release
-`1.0.0-rc2` predates the addition of the Sun Human TY contrast in its
-descriptive manifest, although the required matrices and samples are present.
-For this reason the versioned manifest in `manuscript/manifests/` is the
-analysis authority. The loader emits a warning for this known mismatch;
-`--strict-release` converts it into an error for release audits.
+Dataset release `1.0.0-rc3` contains the same 64 study scopes and 2,288 paired
+samples as the preceding release, with its descriptive manifests updated to
+the 14 biological contrasts used by the manuscript. The versioned manifest in
+`manuscript/manifests/` remains the analysis authority, and
+`--strict-release` verifies that it agrees with the downloaded dataset.
 
 ## Installation
 

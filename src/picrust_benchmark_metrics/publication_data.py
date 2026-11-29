@@ -96,11 +96,10 @@ def validate_manuscript_contrast_version(
 ) -> None:
     """Check whether the dataset snapshot and manuscript select the same contrasts.
 
-    Release ``1.0.0-rc2`` contains all matrices and sample IDs required by the
-    manuscript, but its descriptive manifest predates the addition of the Sun
-    Human TY contrast.  The manuscript manifest bundled with this repository is
-    therefore authoritative for analysis.  ``strict=True`` turns this known
-    release-version mismatch into an error for release audits.
+    The manuscript manifest bundled with this repository is authoritative for
+    analysis. Release audits use this check to ensure that the downloaded
+    dataset describes the same biological contrasts; ``strict=True`` turns any
+    mismatch into an error.
     """
 
     path = Path(dataset_root) / "manifests" / "biological_contrasts.tsv"
